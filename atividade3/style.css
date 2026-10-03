@@ -1,0 +1,203 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    color: aliceblue;
+}
+
+.escondido {
+    display: none !important;
+}
+
+input {
+    color: #000;
+}
+
+header{
+    margin: 0px;
+    padding: 10px;
+    text-align: center;
+    background-color: rgb(1, 1, 141);
+}
+
+header h1{
+    color: aliceblue;
+    margin: 0px;
+    text-shadow: 
+    3px 3px 0 #000,
+    -1px -1px 0 #000,  
+     1px -1px 0 #000,
+    -1px  1px 0 #000,
+     1px  1px 0 #000;
+}
+
+footer{
+    text-align: center;
+    background-color: rgb(1, 1, 141);
+}
+
+body {
+    background-color: #2b2b2b;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+button {
+  background: none;
+  border: none;
+  padding: 0;
+  font: inherit;   /* Herda família, tamanho e peso da fonte do pai */
+  color: inherit;  /* Herda a cor do texto */
+  cursor: pointer; /* Transforma a seta do mouse na mãozinha de clique */
+}
+
+.gridProdutos{
+    width: 100%;
+    min-height: 500px;
+    display: flex;
+    justify-content: space-evenly;
+    background-color: #464646;
+}
+
+.imgProduto{
+    width: 95%;
+    aspect-ratio: 1/1;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.infProdutos{
+    padding: 2%;
+}
+
+.tituloProdutos {
+    background-color: #464646;
+    padding: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.formPesquisa {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.formPesquisa input {
+    padding: 0.4rem 0.6rem;
+    border-radius: 4px;
+    border: 1px solid #777;
+    background-color: #2b2b2b;
+    color: aliceblue;
+    outline: none;
+}
+
+.formPesquisa button {
+    background-color: rgb(54, 235, 22);
+    color: #1a1a1a;
+    font-weight: bold;
+    border: none;
+    border-radius: 4px;
+    padding: 0.4rem 0.8rem;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.formPesquisa button:hover {
+    background-color: rgb(45, 195, 18);
+}
+
+.produto {
+    padding-top: 0.5%;
+    width: 22%;
+    height: fit-content;
+    border-radius: 5px;
+    background-color: #525151;
+}
+
+.bodyCenter{
+    max-width: 800px;
+    width: 100%;
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+.price{
+    font-weight: bold;
+    color: rgb(54, 235, 22);
+    font-size: larger;
+}
+
+.btComprar{
+    border-radius: 5px;
+    font-family: inherit;  /* Herda a fonte do elemento pai */
+    font-size: inherit;    /* Herda o tamanho da fonte */
+    color: #1a1a1a;        /* Herda a cor definida no pai ou no body */
+    background-color: rgb(54, 235, 22);
+    padding: 5px;
+    font-weight: bold;
+    font-weight: bold;
+}
+
+.btComprarHover{
+    background-color: rgb(32, 130, 14);
+}
+
+#quadroEventos {
+    list-style: none; /* Remove as bolinhas da lista */
+    margin-top: 10px;
+}
+
+#quadroEventos li {
+    color: rgb(54, 235, 22); /* Cor de destaque (verde) para a mensagem */
+    font-weight: bold;
+    padding: 4px 0;
+}
+
+@media (max-width: 600px) {
+
+    .tituloProdutos {
+        flex-direction: column;
+        align-items: stretch; /* Faz o título e o formulário ocuparem a largura total */
+    }
+
+    .formPesquisa {
+        width: 100%;
+    }
+
+    .formPesquisa input {
+        flex: 1; /* Faz o campo de texto expandir ocupando o espaço livre antes do botão */
+    }
+    
+    .gridProdutos {
+        flex-direction: column;
+        align-items: center;  
+        gap: 20px;           
+        padding: 20px 0;      
+    }
+
+    .produto {
+        width: 90%; 
+    }
+
+    .bodyCenter {
+        padding: 0 15px; 
+    }
+
+    form {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        margin-bottom: 30px;
+    }
+
+    form input, form button {
+        padding: 10px;
+        font-size: 16px; 
+        color: black;
+    }
+}
