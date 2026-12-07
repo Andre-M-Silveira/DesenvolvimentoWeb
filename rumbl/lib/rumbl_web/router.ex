@@ -18,8 +18,7 @@ defmodule RumblWeb.Router do
     pipe_through :browser
 
     get "/", PageController, :home
-    get "/users", UserController, :index
-    get "/users/:id", UserController, :show
+    resources "/users", UserController
     get "/videos", VideoController, :index
     get "/videos/:id", VideoController, :show
   end
