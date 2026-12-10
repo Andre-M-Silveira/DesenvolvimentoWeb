@@ -1,0 +1,15 @@
+<Layouts.app flash={@flash}>
+  <h1 class="text-2xl font-bold mb-4">Log in</h1>
+
+  <.form :let={f} for={%{}} as={:session} action={~p"/sessions"}>
+    <div>
+      <.input field={f[:username]} type="text" placeholder="Username" />
+    </div>
+    <div>
+      <.input field={f[:password]} type="password" placeholder="Password" />
+    </div>
+    <div class="mt-4">
+      <.button>Log in</.button>
+    </div>
+  </.form>
+</Layouts.app>
